@@ -1,0 +1,26 @@
+baseURL = "https://Emil-Jurkowski.github.io/"
+title = "ML with Emil"
+theme = "PaperMod"
+languageCode = "en-us"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      math = true
+
+[params]
+  author = "Emil Jurkowski"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "Posts"
+    url = "/posts/"
+    weight = 2
+
